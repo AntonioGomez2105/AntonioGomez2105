@@ -15,5 +15,4 @@ Python (pandas, NumPy, scikit-learn, OpenCV, PyTorch) · R · SQL / PL/SQL · SQ
 |---|---|---|
 | [virtual-camera-cv](https://github.com/AntonioGomez2105/virtual-camera-cv) | Real-time virtual camera: filters, RGB histograms, MobileNet-SSD object detection and MediaPipe hand gestures | Python · OpenCV · MediaPipe |
 | [terrorism-multivariate-analysis-r](https://github.com/AntonioGomez2105/terrorism-multivariate-analysis-r) | PCA and exploratory/confirmatory factor analysis of terrorist attacks by method across countries | R · Quarto · lavaan |
-| [ctf-crypto-stego-python](https://github.com/AntonioGomez2105/ctf-crypto-stego-python) | CTF solutions: LSB steganography and attacks on weak RSA | Python |
 | [dna-fasta-tools](https://github.com/AntonioGomez2105/dna-fasta-tools) | Reverse complement and longest-ORF protein translation for FASTA sequences | Python |
